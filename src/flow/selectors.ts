@@ -158,11 +158,8 @@ export const selectors = {
     locate: (page) => page.getByText(CREDITS_RE),
   },
   modelDropdown: {
-    describe: "Model dropdown button (arrow_drop_down), not the settings trigger",
-    locate: (page) =>
-      page
-        .locator(`button:not([aria-label="${SETTINGS_TRIGGER_LABEL}"])`)
-        .filter({ hasText: /arrow_drop_down/ }),
+    describe: 'Model dropdown button labeled "Select model family"',
+    locate: (page) => page.locator('button[aria-label="Select model family"]'),
   },
   modelMenuItems: {
     describe: "Items of the open model menu",
